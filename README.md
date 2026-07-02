@@ -54,12 +54,3 @@ Before executing the steps, ensure you have:
         }
     ]
 }
-
-
-.
-├── dags/
-│   └── fmp_test_dag.py        # Python Airflow DAG executing multi-stock API extraction
-├── docker-compose.yaml        # LocalExecutor production stack definition 
-├── snowflake_setup.sql        # Integration, Stage, Variant Raw & Reporting tables build logic
-├── commands.txt               # Documented terminal workflow guidelines for Docker management
-└── README.md                  # Comprehensive technical documentation
