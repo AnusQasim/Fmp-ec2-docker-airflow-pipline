@@ -1,0 +1,22 @@
+🚀 DOCKER & INFRASTRUCTURE MANAGEMENT COMMANDS
+1. Start Containers in Background (Detached Mode)
+docker-compose up -d
+2. Check the Status and Names of Running Containers
+docker ps
+3. Stop and Remove Containers (Volumes are NOT Deleted)
+docker-compose down
+4. Stop Containers and Completely Reset All Data (Including Volumes/Database)
+docker-compose down -v
+5. Rebuild or Perform a Fresh Restart of Airflow Containers
+docker-compose down && docker-compose up -d --build
+🔍 TROUBLESHOOTING & LIVE LOGS COMMANDS
+6. Follow the Live Logs of Any Container (Useful When Airflow UI Logs Are Unavailable)
+docker logs -f <container_name_or_id>
+
+Example:
+
+docker logs -f fmp-data-pipeline-airflow-worker-1
+7. View the Last 100 Lines of a Container's Logs
+docker logs --tail 100 <container_name>
+8. Check Docker Network Configuration
+docker network ls
